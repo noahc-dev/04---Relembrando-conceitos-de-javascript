@@ -1,0 +1,16 @@
+4. Exploratória – Cadastro de Usuário (será necessário pesquisa)
+
+Crie um objeto que represente um usuário contendo:
+
+let usuario = {
+  nome: "Noah Camargo",
+  idade: 16,
+  email: "noah@email.com",
+  ativo: true
+};
+
+if (usuario.idade >= 18) {
+  console.log("Usuário é maior de idade");
+} else {
+  console.log("Usuário é menor de idade");
+}

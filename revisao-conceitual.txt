@@ -1,0 +1,28 @@
+1. Revisão Conceitual Rápida (Aquecimento para Node.js)
+
+O que é uma variável?
+É um espaço para guardar um valor.
+
+Diferença entre let, var e const:
+Let = Forma antiga de declaração.
+Var = Forma atual de declaração.
+const = Um valor que não pode mudar.
+
+O que é uma função?
+É um bloco de código que executa uma tarefa.
+
+O que é um array?
+É uma lista de valores.
+
+O que é um objeto?
+Guarda informações organizadas em chave e valor.
+
+O que é uma condição (if/else)?
+É usada para tomar decisões.
+
+O que é um laço de repetição?
+É usado para repetir um código várias vezes.
+
+O que é JSON?
+JSON significa JavaScript Object Notation.
+É um formato de texto usado para trocar dados entre sistemas (ex: API).

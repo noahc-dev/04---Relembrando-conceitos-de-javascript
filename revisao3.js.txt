@@ -1,0 +1,14 @@
+3. Revisão 3 – Função de Validação
+
+Crie uma função chamada validarSenha:
+
+function validarSenha(senha) {
+  if (senha.length > 8) {
+    return "Senha válida";
+  } else {
+    return "Senha muito curta";
+  }
+}
+
+console.log(validarSenha("123456"));      // Senha muito curta
+console.log(validarSenha("123456789"));   // Senha válida
